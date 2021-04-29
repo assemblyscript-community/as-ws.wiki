@@ -1,0 +1,3 @@
+Works on:
+- NodeJS
+- Browser
